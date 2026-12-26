@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="220" viewBox="0 0 1080 220" role="img" aria-labelledby="title desc">
+  <title id="title">Origins-Bukkit flow</title>
+  <desc id="desc">A joining player is checked by PlayerOriginChecker, chooses an origin in the picker GUI, is stored by StorageHandler, and is handled by origin listeners.</desc>
+  <rect width="1080" height="220" rx="22" fill="#0b1220"/>
+  <rect x="1" y="1" width="1078" height="218" rx="21" fill="none" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="2"/>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <g transform="translate(26 48)"><rect width="184" height="124" rx="18" fill="#111c35" stroke="#34d399" stroke-opacity="0.55"/><text x="16" y="36" fill="#f8fafc" font-size="15" font-weight="700">Player joins</text><text x="16" y="66" fill="#cbd5e1" font-size="12">AsyncPlayerJoin</text><text x="16" y="88" fill="#94a3b8" font-size="11">server event</text></g>
+    <path d="M214 110 H234" stroke="#34d399" stroke-width="2.5"/><path d="M228 103 L234 110 L228 117" fill="none" stroke="#34d399" stroke-width="2.5"/>
+    <g transform="translate(234 48)"><rect width="190" height="124" rx="18" fill="#111c35" stroke="#34d399" stroke-opacity="0.55"/><text x="16" y="36" fill="#f8fafc" font-size="15" font-weight="700">PlayerOriginChecker</text><text x="16" y="66" fill="#cbd5e1" font-size="12">loads origin data</text><text x="16" y="88" fill="#94a3b8" font-size="11">checks the player</text></g>
+    <path d="M428 110 H448" stroke="#34d399" stroke-width="2.5"/><path d="M442 103 L448 110 L442 117" fill="none" stroke="#34d399" stroke-width="2.5"/>
+    <g transform="translate(448 48)"><rect width="184" height="124" rx="18" fill="#111c35" stroke="#34d399" stroke-opacity="0.55"/><text x="16" y="36" fill="#f8fafc" font-size="15" font-weight="700">Origin picker GUI</text><text x="16" y="66" fill="#cbd5e1" font-size="12">choose an origin</text><text x="16" y="88" fill="#94a3b8" font-size="11">inventory click</text></g>
+    <path d="M636 110 H656" stroke="#34d399" stroke-width="2.5"/><path d="M650 103 L656 110 L650 117" fill="none" stroke="#34d399" stroke-width="2.5"/>
+    <g transform="translate(656 48)"><rect width="180" height="124" rx="18" fill="#111c35" stroke="#a78bfa" stroke-opacity="0.65"/><text x="16" y="36" fill="#f8fafc" font-size="15" font-weight="700">StorageHandler</text><text x="16" y="66" fill="#cbd5e1" font-size="12">save player data</text><text x="16" y="88" fill="#94a3b8" font-size="11">origin record</text></g>
+    <path d="M840 110 H860" stroke="#34d399" stroke-width="2.5"/><path d="M854 103 L860 110 L854 117" fill="none" stroke="#34d399" stroke-width="2.5"/>
+    <g transform="translate(860 48)"><rect width="190" height="124" rx="18" fill="#111c35" stroke="#a78bfa" stroke-opacity="0.65"/><text x="16" y="36" fill="#f8fafc" font-size="15" font-weight="700">Origin listeners</text><text x="16" y="66" fill="#cbd5e1" font-size="12">Bukkit events</text><text x="16" y="88" fill="#94a3b8" font-size="11">powers and abilities</text></g>
+  </g>
+</svg>

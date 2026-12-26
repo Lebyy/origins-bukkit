@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Origins-Bukkit</title>
+  <desc id="desc">Origins-Bukkit: Origins for Bukkit, maintained as a fork of Ruins6/Origins-Bukkit.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#081a24"/><stop offset="55%" stop-color="#0f2c33"/><stop offset="100%" stop-color="#1e1b4b"/></linearGradient>
+    <radialGradient id="orb" cx="40%" cy="35%" r="70%"><stop offset="0%" stop-color="#bbf7d0"/><stop offset="45%" stop-color="#34d399"/><stop offset="100%" stop-color="#0f766e"/></radialGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="50"/></filter>
+  </defs>
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="27" fill="none" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="2"/>
+  <g opacity="0.4" filter="url(#blur)"><circle cx="900" cy="40" r="85" fill="#34d399"/><circle cx="1070" cy="280" r="100" fill="#818cf8"/></g>
+  <g transform="translate(64 52)">
+    <rect width="154" height="30" rx="15" fill="#a7f3d0" fill-opacity="0.12" stroke="#a7f3d0" stroke-opacity="0.35"/>
+    <text x="16" y="20" fill="#d1fae5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">BUKKIT PLUGIN</text>
+    <text x="0" y="113" fill="#f8fafc" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="66" font-weight="750" letter-spacing="-2">Origins-Bukkit</text>
+    <text x="2" y="164" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="23">Origins for Bukkit, maintained as a fork of Ruins6/Origins-Bukkit.</text>
+  </g>
+  <g transform="translate(860 54)">
+    <circle cx="160" cy="106" r="88" fill="url(#orb)" opacity="0.16"/>
+    <circle cx="160" cy="106" r="62" fill="none" stroke="#6ee7b7" stroke-width="22" opacity="0.7"/>
+    <circle cx="160" cy="106" r="32" fill="url(#orb)"/>
+    <g fill="#a7f3d0"><circle cx="66" cy="56" r="7"/><circle cx="252" cy="68" r="6"/><circle cx="286" cy="150" r="8"/><circle cx="238" cy="202" r="5"/><circle cx="92" cy="196" r="6"/><circle cx="48" cy="128" r="5"/></g>
+    <circle cx="160" cy="106" r="88" fill="none" stroke="#c4b5fd" stroke-width="2" stroke-dasharray="4 9" opacity="0.65"/>
+  </g>
+</svg>
